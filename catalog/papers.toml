@@ -48,9 +48,22 @@ title = "Inference from a sampled network"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "salganik2004"
+id = "goodman1961"
 family = 1
 order = 1
+authors = "Goodman"
+year = "1961"
+title = "Snowball Sampling"
+url = "https://doi.org/10.1214/aoms/1177705148"
+kind = "theory"
+root = "Goodman1961"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "salganik2004"
+family = 1
+order = 2
 authors = "Salganik, Heckathorn"
 year = "2004"
 title = "Sampling and Estimation in Hidden Populations Using Respondent-Driven Sampling"
@@ -62,7 +75,7 @@ status = "todo"
 [[paper]]
 id = "goel2010"
 family = 1
-order = 2
+order = 3
 authors = "Goel, Salganik"
 year = "2010"
 title = "Assessing respondent-driven sampling"
@@ -74,7 +87,7 @@ status = "todo"
 [[paper]]
 id = "ribeiro2010"
 family = 1
-order = 3
+order = 4
 authors = "Ribeiro, Towsley"
 year = "2010"
 title = "Estimating and sampling graphs with multidimensional random walks"
@@ -87,7 +100,7 @@ note = "In the 10th ACM SIGCOMM Conference on Internet Measurement (IMC 2010), p
 [[paper]]
 id = "rohe2019"
 family = 1
-order = 4
+order = 5
 authors = "Rohe"
 year = "2019"
 title = "A critical threshold for design effects in network sampling"
@@ -101,9 +114,34 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "goldreich2008"
+id = "bar-yossef2002"
 family = 2
 order = 1
+authors = "Bar-Yossef, Kumar, Sivakumar"
+year = "2002"
+title = "Reductions in streaming algorithms, with an application to counting triangles in graphs"
+url = "https://dl.acm.org/doi/10.5555/545381.545464"
+kind = "theory"
+root = "BarYossef2002"
+status = "todo"
+note = "In the 13th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2002), pp. 623-632."
+
+[[paper]]
+id = "feige2006"
+family = 2
+order = 2
+authors = "Feige"
+year = "2006"
+title = "On Sums of Independent Random Variables with Unbounded Variance and Estimating the Average Degree in a Graph"
+url = "https://doi.org/10.1137/s0097539704447304"
+kind = "theory"
+root = "Feige2006"
+status = "todo"
+
+[[paper]]
+id = "goldreich2008"
+family = 2
+order = 3
 authors = "Goldreich, Ron"
 year = "2008"
 title = "Approximating average parameters of graphs"
@@ -115,7 +153,7 @@ status = "todo"
 [[paper]]
 id = "pagh2012"
 family = 2
-order = 2
+order = 4
 authors = "Pagh, Tsourakakis"
 year = "2012"
 title = "Colorful triangle counting and a MapReduce implementation"
@@ -127,7 +165,7 @@ status = "todo"
 [[paper]]
 id = "jha2013"
 family = 2
-order = 3
+order = 5
 authors = "Jha, Seshadhri, Pinar"
 year = "2013"
 title = "A space efficient streaming algorithm for triangle counting using the birthday paradox"
@@ -140,7 +178,7 @@ note = "In the 19th ACM SIGKDD International Conference on Knowledge Discovery a
 [[paper]]
 id = "seshadhri2014"
 family = 2
-order = 4
+order = 6
 authors = "Seshadhri, Pinar, Kolda"
 year = "2014"
 title = "Wedge sampling for computing clustering coefficients and triangle counts on large graphs †"
@@ -152,7 +190,7 @@ status = "todo"
 [[paper]]
 id = "de-stefani2017"
 family = 2
-order = 5
+order = 7
 authors = "De Stefani, Epasto, Riondato, Upfal"
 year = "2017"
 title = "TRIÈST: Counting Local and Global Triangles in Fully Dynamic Streams with Fixed Memory Size"
@@ -164,7 +202,7 @@ status = "todo"
 [[paper]]
 id = "eden2017"
 family = 2
-order = 6
+order = 8
 authors = "Eden, Levi, Ron, Seshadhri"
 year = "2017"
 title = "Approximately Counting Triangles in Sublinear Time"
@@ -177,7 +215,7 @@ starred = true
 [[paper]]
 id = "eden2018"
 family = 2
-order = 7
+order = 9
 authors = "Eden, Ron, Seshadhri"
 year = "2018"
 title = "On approximating the number of k-cliques in sublinear time"

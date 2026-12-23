@@ -27,10 +27,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Sampling designs](#1-sampling-designs) | 4 | 0 | 0 | 0 | 4 |
-| [2. Sublinear and streaming estimates](#2-sublinear-and-streaming-estimates) | 7 | 0 | 0 | 0 | 7 |
+| [1. Sampling designs](#1-sampling-designs) | 5 | 0 | 0 | 0 | 5 |
+| [2. Sublinear and streaming estimates](#2-sublinear-and-streaming-estimates) | 9 | 0 | 0 | 0 | 9 |
 | [3. Inference from a sampled network](#3-inference-from-a-sampled-network) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **14** | **0** | **0** | **0** | **14** |
+| **All** | **17** | **0** | **0** | **0** | **17** |
 
 <!-- END catalog:summary -->
 
@@ -50,6 +50,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Sampling designs
 
+- [ ] ★ Goodman (1961), [Snowball Sampling](https://doi.org/10.1214/aoms/1177705148)
 - [ ] Salganik, Heckathorn (2004), [Sampling and Estimation in Hidden Populations Using Respondent-Driven Sampling](https://doi.org/10.1111/j.0081-1750.2004.00152.x)
 - [ ] Goel, Salganik (2010), [Assessing respondent-driven sampling](https://doi.org/10.1073/pnas.1000261107)
 - [ ] Ribeiro, Towsley (2010), [Estimating and sampling graphs with multidimensional random walks](https://doi.org/10.1145/1879141.1879192)
@@ -57,6 +58,8 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Sublinear and streaming estimates
 
+- [ ] Bar-Yossef, Kumar, Sivakumar (2002), [Reductions in streaming algorithms, with an application to counting triangles in graphs](https://dl.acm.org/doi/10.5555/545381.545464)
+- [ ] Feige (2006), [On Sums of Independent Random Variables with Unbounded Variance and Estimating the Average Degree in a Graph](https://doi.org/10.1137/s0097539704447304)
 - [ ] Goldreich, Ron (2008), [Approximating average parameters of graphs](https://doi.org/10.1002/rsa.20203)
 - [ ] Pagh, Tsourakakis (2012), [Colorful triangle counting and a MapReduce implementation](https://doi.org/10.1016/j.ipl.2011.12.007)
 - [ ] Jha, Seshadhri, Pinar (2013), [A space efficient streaming algorithm for triangle counting using the birthday paradox](https://doi.org/10.1145/2487575.2487678)
