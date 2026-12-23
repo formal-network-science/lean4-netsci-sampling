@@ -42,3 +42,188 @@ title = "Sublinear and streaming estimates"
 [[family]]
 id = 3
 title = "Inference from a sampled network"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Sampling designs
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "salganik2004"
+family = 1
+order = 1
+authors = "Salganik, Heckathorn"
+year = "2004"
+title = "Sampling and Estimation in Hidden Populations Using Respondent-Driven Sampling"
+url = "https://doi.org/10.1111/j.0081-1750.2004.00152.x"
+kind = "theory+method"
+root = "Salganik2004"
+status = "todo"
+
+[[paper]]
+id = "goel2010"
+family = 1
+order = 2
+authors = "Goel, Salganik"
+year = "2010"
+title = "Assessing respondent-driven sampling"
+url = "https://doi.org/10.1073/pnas.1000261107"
+kind = "empirical"
+root = "Goel2010"
+status = "todo"
+
+[[paper]]
+id = "ribeiro2010"
+family = 1
+order = 3
+authors = "Ribeiro, Towsley"
+year = "2010"
+title = "Estimating and sampling graphs with multidimensional random walks"
+url = "https://doi.org/10.1145/1879141.1879192"
+kind = "theory+algorithm"
+root = "Ribeiro2010"
+status = "todo"
+note = "In the 10th ACM SIGCOMM Conference on Internet Measurement (IMC 2010), pp. 390-403."
+
+[[paper]]
+id = "rohe2019"
+family = 1
+order = 4
+authors = "Rohe"
+year = "2019"
+title = "A critical threshold for design effects in network sampling"
+url = "https://doi.org/10.1214/18-aos1700"
+kind = "theory"
+root = "Rohe2019"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Sublinear and streaming estimates
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "goldreich2008"
+family = 2
+order = 1
+authors = "Goldreich, Ron"
+year = "2008"
+title = "Approximating average parameters of graphs"
+url = "https://doi.org/10.1002/rsa.20203"
+kind = "theory+algorithm"
+root = "Goldreich2008"
+status = "todo"
+
+[[paper]]
+id = "pagh2012"
+family = 2
+order = 2
+authors = "Pagh, Tsourakakis"
+year = "2012"
+title = "Colorful triangle counting and a MapReduce implementation"
+url = "https://doi.org/10.1016/j.ipl.2011.12.007"
+kind = "theory"
+root = "Pagh2012"
+status = "todo"
+
+[[paper]]
+id = "jha2013"
+family = 2
+order = 3
+authors = "Jha, Seshadhri, Pinar"
+year = "2013"
+title = "A space efficient streaming algorithm for triangle counting using the birthday paradox"
+url = "https://doi.org/10.1145/2487575.2487678"
+kind = "theory"
+root = "Jha2013"
+status = "todo"
+note = "In the 19th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2013), pp. 589-597."
+
+[[paper]]
+id = "seshadhri2014"
+family = 2
+order = 4
+authors = "Seshadhri, Pinar, Kolda"
+year = "2014"
+title = "Wedge sampling for computing clustering coefficients and triangle counts on large graphs †"
+url = "https://doi.org/10.1002/sam.11224"
+kind = "theory"
+root = "Seshadhri2014"
+status = "todo"
+
+[[paper]]
+id = "de-stefani2017"
+family = 2
+order = 5
+authors = "De Stefani, Epasto, Riondato, Upfal"
+year = "2017"
+title = "TRIÈST: Counting Local and Global Triangles in Fully Dynamic Streams with Fixed Memory Size"
+url = "https://doi.org/10.1145/3059194"
+kind = "theory+algorithm"
+root = "DeStefani2017"
+status = "todo"
+
+[[paper]]
+id = "eden2017"
+family = 2
+order = 6
+authors = "Eden, Levi, Ron, Seshadhri"
+year = "2017"
+title = "Approximately Counting Triangles in Sublinear Time"
+url = "https://doi.org/10.1137/15m1054389"
+kind = "theory"
+root = "Eden2017"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "eden2018"
+family = 2
+order = 7
+authors = "Eden, Ron, Seshadhri"
+year = "2018"
+title = "On approximating the number of k-cliques in sublinear time"
+url = "https://doi.org/10.1145/3188745.3188810"
+kind = "theory"
+root = "Eden2018"
+status = "todo"
+note = "In the 50th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2018), pp. 722-734."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Inference from a sampled network
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "klusowski2018"
+family = 3
+order = 1
+authors = "Klusowski, Wu"
+year = "2018"
+title = "Counting Motifs with Graph Sampling"
+url = "https://proceedings.mlr.press/v75/klusowski18a.html"
+kind = "theory"
+root = "Klusowski2018"
+status = "todo"
+note = "In the 31st Conference on Learning Theory (COLT 2018), PMLR 75, pp. 1966-2011."
+
+[[paper]]
+id = "klusowski2020"
+family = 3
+order = 2
+authors = "Klusowski, Wu"
+year = "2020"
+title = "Estimating the number of connected components in a graph via subgraph sampling"
+url = "https://doi.org/10.3150/19-bej1147"
+kind = "theory"
+root = "Klusowski2020"
+status = "todo"
+
+[[paper]]
+id = "crane2021"
+family = 3
+order = 3
+authors = "Crane, Dempsey"
+year = "2021"
+title = "A Statistical Framework for Modern Network Science"
+url = "https://doi.org/10.1214/19-sts759"
+kind = "theory"
+root = "Crane2021"
+status = "todo"
