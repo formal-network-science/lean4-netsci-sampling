@@ -58,7 +58,7 @@ url = "https://doi.org/10.1214/aoms/1177705148"
 kind = "theory"
 root = "Goodman1961"
 status = "formalized"
-commit = "e1a47828384325a80acf5830af1ea73f30d91984"
+commit = "b5cfa5a9a5b91a068fac0226dd2499e335cb43d8"
 starred = true
 
 [[paper]]
