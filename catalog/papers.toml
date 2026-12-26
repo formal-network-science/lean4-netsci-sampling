@@ -57,7 +57,8 @@ title = "Snowball Sampling"
 url = "https://doi.org/10.1214/aoms/1177705148"
 kind = "theory"
 root = "Goodman1961"
-status = "todo"
+status = "formalized"
+commit = "e1a47828384325a80acf5830af1ea73f30d91984"
 starred = true
 
 [[paper]]

@@ -27,10 +27,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Sampling designs](#1-sampling-designs) | 5 | 0 | 0 | 0 | 5 |
+| [1. Sampling designs](#1-sampling-designs) | 5 | 1 | 0 | 0 | 4 |
 | [2. Sublinear and streaming estimates](#2-sublinear-and-streaming-estimates) | 9 | 0 | 0 | 0 | 9 |
 | [3. Inference from a sampled network](#3-inference-from-a-sampled-network) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **17** | **0** | **0** | **0** | **17** |
+| **All** | **17** | **1** | **0** | **0** | **16** |
 
 <!-- END catalog:summary -->
 
@@ -50,7 +50,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Sampling designs
 
-- [ ] ★ Goodman (1961), [Snowball Sampling](https://doi.org/10.1214/aoms/1177705148)
+- [x] ★ Goodman (1961), [Snowball Sampling](https://doi.org/10.1214/aoms/1177705148): [lean4-goodman1961](https://github.com/formal-network-science/lean4-goodman1961)
 - [ ] Salganik, Heckathorn (2004), [Sampling and Estimation in Hidden Populations Using Respondent-Driven Sampling](https://doi.org/10.1111/j.0081-1750.2004.00152.x)
 - [ ] Goel, Salganik (2010), [Assessing respondent-driven sampling](https://doi.org/10.1073/pnas.1000261107)
 - [ ] Ribeiro, Towsley (2010), [Estimating and sampling graphs with multidimensional random walks](https://doi.org/10.1145/1879141.1879192)
